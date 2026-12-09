@@ -24,6 +24,8 @@
 Console.WriteLine("Щя найдём D, ану");
 Console.Write("Введи K пожалуйста: ");
     double k = double.Parse(Console.ReadLine());
+Console.Write("Введи R: ");
+    double r = double.Parse(Console.ReadLine());
 Console.Write("Введи B теперь: ");
     double b = double.Parse(Console.ReadLine());
 Console.Write("Введи ещё A: ");
@@ -32,5 +34,6 @@ Console.Write("Введи X на последок: ");
     double x = double.Parse(Console.ReadLine());
 Console.Write("Ну ладно, введи Y ещё: ");
     double y = double.Parse(Console.ReadLine());
-double D = (Math.Pow (k, -a * x) - a * Math.Sqrt(6) - Math.Cos(3 * a * b)) / Math.Pow (Math.Sin (a * Math.Asin(x) + Math.Log (y)), 2);
+
+double D = (Math.Pow(k, -a * r * x) - a * Math.Sqrt(6) - Math.Cos(3 * a * b)) / Math.Pow(Math.Sin(a * Math.Asin(x) + Math.Log(y)), 2);
 Console.WriteLine($"D = {D:F2}");
