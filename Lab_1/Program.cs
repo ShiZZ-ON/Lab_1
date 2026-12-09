@@ -20,7 +20,8 @@
 
 
 
-//вариант 19
+//вариант 19 высокий
+
 Console.WriteLine("Щя найдём D, ану");
 Console.Write("Введи K пожалуйста: ");
     double k = double.Parse(Console.ReadLine());
